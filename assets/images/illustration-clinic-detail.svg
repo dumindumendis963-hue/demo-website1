@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="detailTitle">
+  <title id="detailTitle">Illustration of sterilised dental instruments arranged on a tray</title>
+  <defs>
+    <linearGradient id="detailBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#128C88"/>
+      <stop offset="100%" stop-color="#0E706D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#detailBg)"/>
+  <rect x="30" y="200" width="340" height="18" rx="9" fill="#ffffff" fill-opacity="0.9"/>
+
+  <!-- mirror tool -->
+  <g transform="translate(100,90) rotate(18)">
+    <rect x="-6" y="0" width="12" height="120" rx="6" fill="#ffffff"/>
+    <circle cx="0" cy="-14" r="20" fill="#ffffff"/>
+    <circle cx="0" cy="-14" r="13" fill="#DCE9F2"/>
+  </g>
+
+  <!-- probe tool -->
+  <g transform="translate(170,80) rotate(-8)">
+    <rect x="-5" y="0" width="10" height="130" rx="5" fill="#ffffff" fill-opacity="0.92"/>
+    <path d="M0,0 L14,-22 L4,-30" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- tooth model -->
+  <g transform="translate(270,150)">
+    <path d="M0,-58 C30,-58 48,-38 50,-14 C52,4 44,24 40,50 C36,70 26,84 16,84 C6,84 4,62 0,62 C-4,62 -6,84 -16,84 C-26,84 -36,70 -40,50 C-44,24 -52,4 -50,-14 C-48,-38 -30,-58 0,-58 Z" fill="#ffffff"/>
+  </g>
+
+  <!-- small dots -->
+  <circle cx="330" cy="70" r="6" fill="#ffffff" fill-opacity="0.5"/>
+  <circle cx="350" cy="100" r="4" fill="#ffffff" fill-opacity="0.4"/>
+</svg>

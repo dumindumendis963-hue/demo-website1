@@ -1,0 +1,44 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="doctorTitle">
+  <title id="doctorTitle">Illustrated portrait of a dentist in a white coat</title>
+  <defs>
+    <linearGradient id="docBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7F0F8"/>
+      <stop offset="100%" stop-color="#DCE9F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#docBg)"/>
+  <circle cx="240" cy="240" r="210" fill="#12335A" fill-opacity="0.04"/>
+
+  <!-- shoulders / coat -->
+  <path d="M90,480 C90,370 155,320 240,320 C325,320 390,370 390,480 Z" fill="#FFFFFF" stroke="#DFE5EB" stroke-width="2"/>
+  <path d="M240,320 L240,480" stroke="#DFE5EB" stroke-width="2"/>
+  <path d="M205,330 L240,375 L275,330" fill="none" stroke="#128C88" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- neck -->
+  <rect x="215" y="255" width="50" height="60" rx="16" fill="#E3B594"/>
+
+  <!-- head -->
+  <ellipse cx="240" cy="195" rx="78" ry="86" fill="#EFC7A6"/>
+
+  <!-- hair -->
+  <path d="M162,190 C158,120 195,84 240,84 C285,84 322,120 318,190 C312,150 292,150 288,168 C270,150 216,150 196,168 C190,148 168,150 162,190 Z" fill="#12335A"/>
+
+  <!-- ears -->
+  <ellipse cx="160" cy="200" rx="10" ry="16" fill="#EFC7A6"/>
+  <ellipse cx="320" cy="200" rx="10" ry="16" fill="#EFC7A6"/>
+
+  <!-- simple facial features -->
+  <g stroke="#12335A" stroke-width="4" stroke-linecap="round">
+    <line x1="205" y1="190" x2="222" y2="188"/>
+    <line x1="258" y1="188" x2="275" y2="190"/>
+  </g>
+  <path d="M212,240 Q240,262 268,240" fill="none" stroke="#12335A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- dental mask around neck, signature detail -->
+  <path d="M195,300 Q240,320 285,300" fill="none" stroke="#17A6A1" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- name badge -->
+  <rect x="205" y="400" width="70" height="22" rx="5" fill="#128C88"/>
+  <rect x="213" y="407" width="54" height="4" rx="2" fill="#ffffff" fill-opacity="0.85"/>
+  <rect x="213" y="414" width="34" height="4" rx="2" fill="#ffffff" fill-opacity="0.6"/>
+</svg>

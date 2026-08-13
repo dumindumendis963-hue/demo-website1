@@ -1,0 +1,39 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="consultTitle">
+  <title id="consultTitle">Illustration of a clipboard and tooth chart representing an oral health consultation</title>
+  <defs>
+    <linearGradient id="consultBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E706D"/>
+      <stop offset="100%" stop-color="#0B2340"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#consultBg)"/>
+  <circle cx="400" cy="40" r="110" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="50" cy="270" r="90" fill="#17A6A1" fill-opacity="0.15"/>
+
+  <!-- clipboard -->
+  <g transform="translate(150,55)">
+    <rect x="0" y="0" width="150" height="190" rx="10" fill="#ffffff"/>
+    <rect x="45" y="-12" width="60" height="24" rx="8" fill="#DCE9F2"/>
+    <rect x="20" y="30" width="110" height="10" rx="5" fill="#DFE5EB"/>
+    <rect x="20" y="52" width="80" height="10" rx="5" fill="#DFE5EB"/>
+    <g transform="translate(20,80)">
+      <circle cx="6" cy="6" r="6" fill="#128C88"/>
+      <path d="M3,6 L5,9 L9,3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="20" y="1" width="90" height="10" rx="5" fill="#EEF1F4"/>
+    </g>
+    <g transform="translate(20,108)">
+      <circle cx="6" cy="6" r="6" fill="#128C88"/>
+      <path d="M3,6 L5,9 L9,3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="20" y="1" width="70" height="10" rx="5" fill="#EEF1F4"/>
+    </g>
+    <g transform="translate(20,136)">
+      <circle cx="6" cy="6" r="6" fill="none" stroke="#9AA7B4" stroke-width="2"/>
+      <rect x="20" y="1" width="100" height="10" rx="5" fill="#EEF1F4"/>
+    </g>
+  </g>
+
+  <!-- small tooth icon top right of clipboard -->
+  <g transform="translate(345,110)">
+    <path d="M0,-30 C15,-30 25,-20 26,-8 C27,3 22,14 20,28 C18,38 13,45 8,45 C3,45 2,32 0,32 C-2,32 -3,45 -8,45 C-13,45 -18,38 -20,28 C-22,14 -27,3 -26,-8 C-25,-20 -15,-30 0,-30 Z" fill="#ffffff"/>
+  </g>
+</svg>

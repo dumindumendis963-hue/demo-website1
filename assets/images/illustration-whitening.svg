@@ -1,0 +1,36 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="whitenTitle">
+  <title id="whitenTitle">Illustration of a bright, sparkling tooth representing teeth whitening</title>
+  <defs>
+    <linearGradient id="whitenBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C6FA8"/>
+      <stop offset="100%" stop-color="#1D4A80"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#whitenBg)"/>
+  <circle cx="240" cy="150" r="130" fill="#ffffff" fill-opacity="0.06"/>
+
+  <!-- rays -->
+  <g stroke="#ffffff" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round">
+    <line x1="240" y1="40" x2="240" y2="15"/>
+    <line x1="150" y1="75" x2="132" y2="58"/>
+    <line x1="330" y1="75" x2="348" y2="58"/>
+    <line x1="120" y1="150" x2="95" y2="150"/>
+    <line x1="360" y1="150" x2="385" y2="150"/>
+  </g>
+
+  <!-- tooth -->
+  <g transform="translate(240,165)">
+    <path d="M0,-80 C40,-80 65,-54 68,-20 C71,5 61,35 55,72 C50,97 37,117 22,117 C8,117 5,87 0,87 C-5,87 -8,117 -22,117 C-37,117 -50,97 -55,72 C-61,35 -71,5 -68,-20 C-65,-54 -40,-80 0,-80 Z" fill="#ffffff"/>
+    <path d="M-30,-40 C-26,-56 -12,-64 4,-62" fill="none" stroke="#DCE9F2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#ffffff">
+    <g transform="translate(150,110)">
+      <path d="M0,-14 L3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3 Z"/>
+    </g>
+    <g transform="translate(330,200)" opacity="0.85">
+      <path d="M0,-9 L2,-2 9,0 2,2 0,9 -2,2 -9,0 -2,-2 Z"/>
+    </g>
+  </g>
+</svg>

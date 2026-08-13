@@ -1,0 +1,36 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="implantTitle">
+  <title id="implantTitle">Diagram illustration of a dental implant and crown</title>
+  <defs>
+    <linearGradient id="implantGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4A80"/>
+      <stop offset="100%" stop-color="#0B2340"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#implantGrad)"/>
+  <circle cx="380" cy="60" r="120" fill="#17A6A1" fill-opacity="0.12"/>
+  <circle cx="60" cy="260" r="90" fill="#2C6FA8" fill-opacity="0.15"/>
+
+  <!-- crown -->
+  <path d="M240,50 C270,50 288,68 290,90 C291,104 285,118 281,134 L199,134 C195,118 189,104 190,90 C192,68 210,50 240,50 Z" fill="#ffffff"/>
+
+  <!-- abutment -->
+  <rect x="222" y="134" width="36" height="30" fill="#DFE5EB"/>
+
+  <!-- implant screw -->
+  <path d="M228,164 L252,164 L246,244 C246,254 234,254 234,244 Z" fill="#B9C9D8"/>
+  <g stroke="#0B2340" stroke-width="3">
+    <line x1="226" y1="176" x2="254" y2="176"/>
+    <line x1="227" y1="190" x2="253" y2="190"/>
+    <line x1="228" y1="204" x2="252" y2="204"/>
+    <line x1="230" y1="218" x2="250" y2="218"/>
+    <line x1="232" y1="232" x2="248" y2="232"/>
+  </g>
+
+  <!-- gum line -->
+  <path d="M120,168 Q240,190 360,168 L360,190 Q240,212 120,190 Z" fill="#E39B9B" fill-opacity="0.5"/>
+
+  <!-- measurement lines -->
+  <line x1="80" y1="55" x2="80" y2="255" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <line x1="76" y1="55" x2="84" y2="55" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+  <line x1="76" y1="255" x2="84" y2="255" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>

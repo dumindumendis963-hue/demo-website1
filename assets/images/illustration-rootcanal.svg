@@ -1,0 +1,27 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rootCanalTitle">
+  <title id="rootCanalTitle">Illustration of a tooth cross-section representing gentle root canal treatment</title>
+  <defs>
+    <linearGradient id="rootBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D4A80"/>
+      <stop offset="100%" stop-color="#0B2340"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="300" fill="url(#rootBg)"/>
+  <circle cx="80" cy="60" r="100" fill="#17A6A1" fill-opacity="0.12"/>
+  <circle cx="420" cy="240" r="90" fill="#2C6FA8" fill-opacity="0.15"/>
+
+  <!-- tooth cross-section -->
+  <g transform="translate(240,150)">
+    <path d="M0,-95 C42,-95 68,-68 70,-32 C72,-8 64,14 58,44 L-58,44 C-64,14 -72,-8 -70,-32 C-68,-68 -42,-95 0,-95 Z" fill="#ffffff"/>
+    <!-- inner canal, gently highlighted -->
+    <path d="M0,-70 C22,-70 34,-54 35,-32 C36,-14 30,4 24,30 L-24,30 C-30,4 -36,-14 -35,-32 C-34,-54 -22,-70 0,-70 Z" fill="#DCE9F2"/>
+    <!-- root canals -->
+    <path d="M-14,30 C-16,60 -18,84 -18,110" fill="none" stroke="#128C88" stroke-width="7" stroke-linecap="round"/>
+    <path d="M14,30 C16,60 18,84 18,110" fill="none" stroke="#128C88" stroke-width="7" stroke-linecap="round"/>
+    <!-- calm checkmark to signal relief -->
+    <g transform="translate(0,-8)">
+      <circle r="20" fill="#17A6A1"/>
+      <path d="M-8,0 L-2,7 L9,-8" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
